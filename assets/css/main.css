@@ -12374,3 +12374,25 @@ blockquote {
 
 /* hide-platform-badges */
 .w-webflow-badge, .w-hidden-badge, .promotion-labels-wrap, .promotion-label-button, .buy-template { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+
+/* hide-template-promo-widgets */
+.get-this-template,
+.access-button-2,
+.purchase-button-2,
+.purchase-button,
+.buy-now,
+.buy-now-button,
+.promotion-banner-wrap,
+.access-wrap,
+.access-banner,
+.access-box,
+.hire-button,
+.more-templates-banner,
+.brix-badge,
+[class*="all-access"],
+[class*="get-this-template"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
