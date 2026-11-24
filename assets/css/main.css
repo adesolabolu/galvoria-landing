@@ -12371,3 +12371,6 @@ blockquote {
     grid-area: span 1 / span 2 / span 1 / span 2;
   }
 }
+
+/* hide-platform-badges */
+.w-webflow-badge, .w-hidden-badge, .promotion-labels-wrap, .promotion-label-button, .buy-template { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
